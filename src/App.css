@@ -1,0 +1,114 @@
+body{
+  background-color: #000000;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  font-family: "Roboto", sans-serif;
+}
+
+.flex{
+  display: flex;
+  gap: 20px;
+}
+
+h1{
+  font-size: 52px;
+  font-weight: 900;
+  letter-spacing: 4px;
+}
+
+h5{
+  font-size: 24px;
+}
+
+p{
+  font-size: 16px;
+}
+
+.text-grad{
+  background: linear-gradient(90deg, rgb(14, 170, 222), white, purple);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.header, .sub-header, .content, .talktous, .clients{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.header{
+  margin: 80px auto 40px auto;
+}
+
+.sub-header{
+  margin-bottom: 40px;
+}
+
+.video{
+  margin-bottom:40px ;
+  display: flex;
+  justify-content: center;
+}
+
+.talktous a{
+  color: #cbc7c7;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.talktous a:hover{
+  color: #ffffff;
+}
+
+.talktous button{
+  font-size: 15px;
+  background-color: #ffffff;
+  color: #000000;
+  padding: 10px 20px;
+  cursor: pointer;
+  border: 1px solid white ;
+  border-radius: 30px;
+}
+
+.talktous button:hover{
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.clientslogos{
+  margin-left: 50px;
+  gap: 35px;
+}
+
+
+.clientslogos {
+    overflow: hidden;
+    white-space: nowrap;
+    width: 30%;
+    padding: 20px 0;
+  }
+
+  .logos {
+    display: inline-block;
+    animation: scroll 6s linear infinite;
+  }
+
+  .logos h5 {
+    width: 100px;
+    margin: 0 30px;
+    display: inline-block;
+  }
+
+  @keyframes scroll {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+
+
